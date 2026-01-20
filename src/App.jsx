@@ -1,0 +1,1 @@
+import React from 'react';import SmartResumeAnalyzer from './SmartResumeAnalyzer';export default function App(){return <SmartResumeAnalyzer/>;}
